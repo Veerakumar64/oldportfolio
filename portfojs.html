@@ -1,0 +1,239 @@
+<!doctype html>
+<html>
+<head>
+<title>Project</title>
+
+<style>
+body
+{
+background-color:#4dd2ff;
+margin:0;
+padding:0;
+}
+
+#he
+{
+width:100%;
+background-color:#003366;
+display:grid;
+grid-template-columns:auto auto auto 10px;
+border-style:outset;
+border:5px solid #4d004d;
+}
+#he2
+{
+background-color:none;
+color:#7d150a;
+padding-top:20px;
+padding-left:20px;
+margin-right:0;
+font-size:50px;
+font-family:sans-serif;
+}
+
+h1
+{
+text-align:center;
+color:#66ffcc;
+font-size:50px;
+padding-right:50px;
+font-family:Castellar;
+}
+
+#i1
+{
+width:200px;
+height:200px;
+border-radius:50%;
+margin:15px;
+
+}
+
+#n1 .aa1
+{
+color:#e63900;
+display:inline-block;
+margin-top:10px;
+margin-bottom:10px;
+text-align:center;
+font-size:35px;
+font-family:Algerian;
+text-decoration:none;
+padding:15px;
+}
+
+.aa1:hover
+{
+background-color:#66b3ff;
+}
+
+#d1
+{
+
+}
+
+.if
+{
+
+border-style:inset;
+border:5px solid #4d004d;
+width:100%;
+height:500px;
+background-color:#ffffe6;
+margin-top:5px;
+}
+
+#ft
+{
+background-color:#ff9966;
+width:100%;
+height:300px;
+
+padding-top:0;
+padding-bottom:30px;
+border-style:ouset;
+border:5px solid #4d004d;
+}
+
+.im1
+{
+width:20px;
+height:20px;
+}
+
+.ftp1
+{
+display:grid;
+grid-template-columns:0 200px;
+gap:10px;
+margin-left:650px;
+padding:10px;
+}
+.ftp2
+{
+display:grid;
+grid-template-columns:0 0;
+gap:10px;
+margin-left:650px;
+padding:10px;
+}
+.ftp3
+{
+display:grid;
+grid-template-columns:0 0;
+gap:10px;
+margin-left:650px;
+padding:10px;
+}
+
+.a1
+{
+text-decoration:none;
+margin-left:20px;
+padding-left:10px;
+font-family:Lucida Handwriting;
+color:#b3003b;
+}
+
+#al
+{
+padding-left:25px;
+
+}
+
+#h3
+{
+color:#008080;
+font-size:30px;
+font-family:Maiandra GD;
+text-align:center;
+padding-right:60px;
+}
+
+.cr
+{
+color:#e6e600;
+font-size:20px;
+font-family:SimSun-ExtG;
+text-align:center;
+padding-left:90px;
+}
+
+</style>
+</head>
+
+<body>
+<header id="he" onmouseover="out()" onmouseout="normal()">
+<img src="Images/vk.jpg" alt="" id="i1" onmouseover="out()" onmouseout="normal()">
+
+
+<nav id="n1">
+<h1 id="hmo" onmouseover="out()" onmouseout="normal()">VEERAKUMAR N</h1>
+<a href="education.html" target="i" class="aa1">Education</a>
+<a href="skill.html" target="i" class="aa1">Skills</a>
+<a href="biodata.html" target="i" class="aa1">BioData</a>
+<a href="projecta.html" target="i" class="aa1">Project</a>
+<a href="resumepdf.html" target="i" class="aa1">Resume</a>
+</nav>
+<h2 id="he2"></h2>
+</header>
+
+
+<div id="d1">
+<iframe border="2" class="if" name="i"></iframe>
+</div>
+
+
+<footer id="ft">
+<h3 id="h3">
+Contact Info
+</h3>
+
+<div class="ftp1">
+<img src="Images/call.png" class="im1"><a  class="a1">+91 8270609457</a>
+</div>
+
+<div class="ftp2">
+<img src="Images/linkedin.png" class="im1">
+<a href="https://www.linkedin.com/in/veerakumar-n-086a37284?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="a1">LinkedIn</a>
+</div>
+
+<div class="ftp3">
+<img src="Images/mail.png" class="im1"><a href="mailto:veerakumarnece@gmail" class="a1">veerakumarnece@gmail.com</a>
+</div>
+
+<p class="cr">Copyrights © veerakumar, All Right Reserved.</p>
+</footer>
+</body>
+<script>
+var head=document.getElementById("he2");
+var n=setInterval(data,1000);
+function data()
+{
+var d=new Date();
+head.innerText=d.getHours()+":"+d.getMinutes()+":"+d.getSeconds();
+}
+//image zoom out
+function out()
+{
+var im=document.getElementById("i1");
+var h=document.getElementById("he");
+var hm=document.getElementById("hmo");
+var head=document.getElementById("he2");
+im.style.borderRadius="10%";
+he.style.backgroundColor="pink";
+hm.style.color="red";
+head.style.color="";
+}
+function normal()
+{
+var im=document.getElementById("i1");
+var h=document.getElementById("he");
+var hm=document.getElementById("hmo");
+he.style.backgroundColor="#003366";
+im.style.borderRadius="50%";
+hm.style.color="blue";
+head.style.color="#ff80aa";
+}
+</script>
+</html>
